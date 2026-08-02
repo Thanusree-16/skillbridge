@@ -37,4 +37,12 @@ public class ApplicationController {
 
         return applicationService.getApplicationsByJobId(jobId);
     }
+
+
+    @GetMapping("/student/{freelancerId}")
+    public List<ApplicationResponse> getApplicationsByStudent(
+            @PathVariable String freelancerId) {
+
+        return applicationService.getApplicationsByFreelancerId(freelancerId);
+    }
 }

@@ -13,4 +13,6 @@ public interface ApplicationRepository extends MongoRepository<Application, Stri
 
     List<Application> findByJobId(String jobId);
 
+    List<Application> findByFreelancerId(String freelancerId);
+
 }

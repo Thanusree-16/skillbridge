@@ -48,6 +48,15 @@ public class ApplicationService {
     }
 
 
+    public List<ApplicationResponse> getApplicationsByFreelancerId(String freelancerId) {
+
+        return applicationRepository.findByFreelancerId(freelancerId)
+                .stream()
+                .map(this::mapToResponse)
+                .toList();
+    }
+
+
     private ApplicationResponse mapToResponse(Application application) {
 
         ApplicationResponse response = new ApplicationResponse();
